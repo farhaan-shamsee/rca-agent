@@ -1,0 +1,45 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build/test artifacts
+*.test
+*.out
+.coverprofile
+cover.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+.claude/settings.local.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*secret*
+*credential*
+*token*
+
+# Generated RCA output files
+output/
+*.rca.md
+
+# Ollama model cache (if local)
+models/
